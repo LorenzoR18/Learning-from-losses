@@ -1,2 +1,2 @@
 # Learning-from-losses
-R scripts for data preparation, concordance sensitivity to the number of locations, resource selection function modelling, spatial predictions, and robustness analyses of recorded white rhino poaching deaths in southern Kruger National Park, South Africa (2011–2017).
+R scripts for data preparation (Data Preparation.R), concordance sensitivity to the number of locations (Concordance Sensitivity.R), resource selection function modelling (Pooled model.R), spatial predictions (Poaching risk heatmpas.R), and robustness analyses (Hold out validation_all plots.R) of recorded white rhino poaching deaths in southern Kruger National Park, South Africa (2011–2017).
